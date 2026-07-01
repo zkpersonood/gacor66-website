@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games — GACOR66</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><i class="ti ti-crown"></i> GACOR66</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="games.html" class="nav-link active">Games</a>
+                <a href="promotions.html" class="nav-link">Promo</a>
+                <a href="help.html" class="nav-link">Help</a>
+            </div>
+            <div class="nav-actions" id="navActions">
+                <a href="login.html" class="btn-nav btn-login">Login</a>
+                <a href="register.html" class="btn-nav btn-register">Daftar</a>
+            </div>
+            <div class="nav-actions logged-in" id="navLogged" style="display:none;">
+                <div class="user-balance"><i class="ti ti-wallet"></i><span id="balanceAmount">Rp 0</span></div>
+                <a href="dashboard.html" class="btn-nav btn-dashboard"><i class="ti ti-layout-dashboard"></i></a>
+                <button class="btn-nav btn-logout" onclick="logout()"><i class="ti ti-logout"></i></button>
+            </div>
+            <button class="hamburger" onclick="toggleMenu()"><i class="ti ti-menu-2"></i></button>
+        </div>
+    </nav>
+    <div class="games-page">
+        <div class="container">
+            <h1 style="font-size:32px;margin-bottom:8px;">Semua <span class="text-gold">Games</span></h1>
+            <p style="color:var(--text2);margin-bottom:40px;">Pilih game favorit kamu dan mulai bermain!</p>
+            <div class="games-page-grid">
+                <div class="game-page-card"><div class="game-thumb" style="background:linear-gradient(135deg,#ff6b6b,#ee5a24);">🎰</div><div class="game-title">Gates of Olympus</div></div>
+                <div class="game-page-card"><div class="game-thumb" style="background:linear-gradient(135deg,#f39c12,#e74c3c);">🎰</div><div class="game-title">Starlight Princess</div></div>
+                <div class="game-page-card"><div class="game-thumb" style="background:linear-gradient(135deg,#2ecc71,#27ae60);">🎰</div><div class="game-title">Sweet Bonanza</div></div>
+                <div class="game-page-card"><div class="game-thumb" style="background:linear-gradient(135deg,#3498db,#2980b9);">🎰</div><div class="game-title">Sugar Rush</div></div>
+                <div class="game-page-card"><div class="game-thumb" style="background:linear-gradient(135deg,#9b59b6,#8e44ad);">🎰</div><div class="game-title">Gatot Kaca</div></div>
+                <div class="game-page-card"><div class="game-thumb" style="background:linear-gradient(135deg,#e74c3c,#c0392b);">🎰</div><div class="game-title">Zeus vs Hades</div></div>
+                <div class="game-page-card"><div class="game-thumb" style="background:linear-gradient(135deg,#f1c40f,#f39c12);">🎰</div><div class="game-title">5 Lions Megaways</div></div>
+                <div class="game-page-card"><div class="game-thumb" style="background:linear-gradient(135deg,#1abc9c,#16a085);">🎰</div><div class="game-title">Mahjong Ways</div></div>
+                <div class="game-page-card"><div class="game-thumb" style="background:linear-gradient(135deg,#6c5ce7,#a29bfe);">🃏</div><div class="game-title">Baccarat Live</div></div>
+                <div class="game-page-card"><div class="game-thumb" style="background:linear-gradient(135deg,#fd79a8,#e84393);">🃏</div><div class="game-title">Roulette Live</div></div>
+                <div class="game-page-card"><div class="game-thumb" style="background:linear-gradient(135deg,#00cec9,#0984e3);">⚽</div><div class="game-title">Sports Betting</div></div>
+                <div class="game-page-card"><div class="game-thumb" style="background:linear-gradient(135deg,#00b894,#00cec9);">🎲</div><div class="game-title">Dice Game</div></div>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 GACOR66 — Platform Gaming Terpercaya</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

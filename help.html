@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bantuan — GACOR66</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><i class="ti ti-crown"></i> GACOR66</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="games.html" class="nav-link">Games</a>
+                <a href="promotions.html" class="nav-link">Promo</a>
+                <a href="help.html" class="nav-link active">Help</a>
+            </div>
+            <div class="nav-actions" id="navActions">
+                <a href="login.html" class="btn-nav btn-login">Login</a>
+                <a href="register.html" class="btn-nav btn-register">Daftar</a>
+            </div>
+            <div class="nav-actions logged-in" id="navLogged" style="display:none;">
+                <div class="user-balance"><i class="ti ti-wallet"></i><span id="balanceAmount">Rp 0</span></div>
+                <a href="dashboard.html" class="btn-nav btn-dashboard"><i class="ti ti-layout-dashboard"></i></a>
+                <button class="btn-nav btn-logout" onclick="logout()"><i class="ti ti-logout"></i></button>
+            </div>
+            <button class="hamburger" onclick="toggleMenu()"><i class="ti ti-menu-2"></i></button>
+        </div>
+    </nav>
+    <div class="games-page">
+        <div class="container">
+            <h1 style="font-size:32px;margin-bottom:8px;">Bantuan <span class="text-gold">& FAQ</span></h1>
+            <p style="color:var(--text2);margin-bottom:40px;">Pertanyaan yang sering ditanyakan</p>
+            <div class="help-faq">
+                <div class="help-faq-item active">
+                    <div class="help-faq-question">
+                        Bagaimana cara mendaftar?
+                        <i class="ti ti-chevron-down"></i>
+                    </div>
+                    <div class="help-faq-answer">
+                        Klik tombol "Daftar" di pojok kanan atas, isi username, email, dan password. Setelah registrasi, kamu langsung mendapatkan bonus new member Rp 50.000!
+                    </div>
+                </div>
+                <div class="help-faq-item">
+                    <div class="help-faq-question">
+                        Bagaimana cara deposit?
+                        <i class="ti ti-chevron-down"></i>
+                    </div>
+                    <div class="help-faq-answer">
+                        Login ke akun kamu, klik "Deposit" di dashboard, pilih metode pembayaran (Bank Transfer, E-Wallet, atau Pulsa), masukkan jumlah, dan ikuti instruksi. Deposit akan diproses dalam hitungan detik!
+                    </div>
+                </div>
+                <div class="help-faq-item">
+                    <div class="help-faq-question">
+                        Bagaimana cara withdraw?
+                        <i class="ti ti-chevron-down"></i>
+                    </div>
+                    <div class="help-faq-answer">
+                        Login ke akun, klik "Withdraw" di dashboard, masukkan jumlah dan rekening tujuan. Minimal withdraw Rp 50.000. Proses maksimal 3 menit!
+                    </div>
+                </div>
+                <div class="help-faq-item">
+                    <div class="help-faq-question">
+                        Metode pembayaran apa saja yang diterima?
+                        <i class="ti ti-chevron-down"></i>
+                    </div>
+                    <div class="help-faq-answer">
+                        Kami menerima Transfer Bank (BCA, BRI, BNI, Mandiri), E-Wallet (GoPay, OVO, Dana, LinkAja), dan Pulsa (Telkomsel, XL, Indosat).
+                    </div>
+                </div>
+                <div class="help-faq-item">
+                    <div class="help-faq-question">
+                        Apakah aman bermain di GACOR66?
+                        <i class="ti ti-chevron-down"></i>
+                    </div>
+                    <div class="help-faq-answer">
+                        Ya! GACOR66 menggunakan sistem keamanan berlapis dengan enkripsi SSL 256-bit. Semua data dan transaksi kamu terjamin aman.
+                    </div>
+                </div>
+                <div class="help-faq-item">
+                    <div class="help-faq-question">
+                        Bagaimana cara menghubungi customer service?
+                        <i class="ti ti-chevron-down"></i>
+                    </div>
+                    <div class="help-faq-answer">
+                        Customer service kami online 24/7. Kamu bisa menghubungi kami melalui Live Chat di website, WhatsApp, atau Telegram. Klik tombol chat di pojok kanan bawah!
+                    </div>
+                </div>
+                <div class="help-faq-item">
+                    <div class="help-faq-question">
+                        Apakah ada bonus untuk member VIP?
+                        <i class="ti ti-chevron-down"></i>
+                    </div>
+                    <div class="help-faq-answer">
+                        Ya! Kami memiliki program VIP dengan berbagai keuntungan: cashback lebih tinggi, bonus eksklusif, dedicated account manager, dan undangan event spesial.
+                    </div>
+                </div>
+                <div class="help-faq-item">
+                    <div class="help-faq-question">
+                        Berapa lama proses withdraw?
+                        <i class="ti ti-chevron-down"></i>
+                    </div>
+                    <div class="help-faq-answer">
+                        Proses withdraw biasanya selesai dalam 1-3 menit. Jika ada kendala, silakan hubungi customer service kami.
+                    </div>
+                </div>
+            </div>
+            <div style="text-align:center;margin-top:40px;">
+                <p style="color:var(--text2);margin-bottom:16px;">Masih punya pertanyaan?</p>
+                <a href="#" class="btn btn-primary">
+                    <i class="ti ti-message"></i> Hubungi Customer Service
+                </a>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 GACOR66 — Platform Gaming Terpercaya</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

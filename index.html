@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GACOR66 — Platform Gaming Terpercaya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👑</text></svg>">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="ti ti-crown"></i>
+                GACOR66
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="games.html" class="nav-link">Games</a>
+                <a href="promotions.html" class="nav-link">Promo</a>
+                <a href="help.html" class="nav-link">Help</a>
+            </div>
+            <div class="nav-actions" id="navActions">
+                <a href="login.html" class="btn-nav btn-login">Login</a>
+                <a href="register.html" class="btn-nav btn-register">Daftar</a>
+            </div>
+            <div class="nav-actions logged-in" id="navLogged" style="display:none;">
+                <div class="user-balance" id="userBalance">
+                    <i class="ti ti-wallet"></i>
+                    <span id="balanceAmount">Rp 0</span>
+                </div>
+                <a href="dashboard.html" class="btn-nav btn-dashboard">
+                    <i class="ti ti-layout-dashboard"></i> Dashboard
+                </a>
+                <button class="btn-nav btn-logout" onclick="logout()">
+                    <i class="ti ti-logout"></i>
+                </button>
+            </div>
+            <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <i class="ti ti-menu-2"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo"><i class="ti ti-crown"></i> GACOR66</div>
+            <button onclick="toggleMenu()"><i class="ti ti-x"></i></button>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="index.html" class="mobile-link active">
+                <i class="ti ti-home"></i> Home
+            </a>
+            <a href="games.html" class="mobile-link">
+                <i class="ti ti-device-gamepad-2"></i> Games
+            </a>
+            <a href="promotions.html" class="mobile-link">
+                <i class="ti ti-gift"></i> Promosi
+            </a>
+            <a href="help.html" class="mobile-link">
+                <i class="ti ti-help-circle"></i> Bantuan
+            </a>
+            <div class="mobile-divider"></div>
+            <a href="login.html" class="mobile-link">
+                <i class="ti ti-login"></i> Login
+            </a>
+            <a href="register.html" class="mobile-link btn-mobile-register">
+                <i class="ti ti-user-plus"></i> Daftar Sekarang
+            </a>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="badge animate-float">
+                <i class="ti ti-bolt"></i>
+                Platform Gaming #1 Indonesia
+            </div>
+            <h1 class="hero-title">
+                MAIN GAME,<br>
+                <span class="text-gold">JACKPOT BESAR!</span>
+            </h1>
+            <p class="hero-desc">
+                Platform gaming terpercaya dengan minimal deposit rendah, proses cepat, dan jackpot besar yang menanti kamu.
+            </p>
+            
+            <div class="hero-buttons">
+                <a href="register.html" class="btn btn-primary btn-lg">
+                    <i class="ti ti-player-play"></i>
+                    Mulai Bermain
+                </a>
+                <a href="games.html" class="btn btn-secondary btn-lg">
+                    <i class="ti ti-device-gamepad-2"></i>
+                    Lihat Games
+                </a>
+            </div>
+            
+            <!-- PRIZE POOL -->
+            <div class="pool-card animate-glow">
+                <div class="pool-label">
+                    <i class="ti ti-trophy"></i>
+                    Jackpot Prizepool
+                </div>
+                <div class="pool-amount" id="poolAmount">363,597.86</div>
+                <div class="pool-sub">$EXT tokens ready to win</div>
+                <div class="pool-bar">
+                    <div class="pool-bar-fill" id="poolBar"></div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-particles" id="particles"></div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card animate-fade-up" style="--delay: 0.1s">
+                    <div class="stat-icon">🎰</div>
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Game Tersedia</div>
+                </div>
+                <div class="stat-card animate-fade-up" style="--delay: 0.2s">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-number" data-target="10000">0</div>
+                    <div class="stat-label">Active Players</div>
+                </div>
+                <div class="stat-card animate-fade-up" style="--delay: 0.3s">
+                    <div class="stat-icon">💰</div>
+                    <div class="stat-number" data-target="5000">0</div>
+                    <div class="stat-label">Min Deposit</div>
+                </div>
+                <div class="stat-card animate-fade-up" style="--delay: 0.4s">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-number" data-target="24">0</div>
+                    <div class="stat-label">Jam Online</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Kenapa Pilih <span class="text-gold">GACOR66</span>?</h2>
+                <p>Keunggulan yang membuat kami berbeda</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" style="--delay: 0.1s">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Proses Cepat</h3>
+                    <p>Deposit dan withdraw diproses dalam hitungan detik, bukan menit.</p>
+                </div>
+                <div class="feature-card" style="--delay: 0.2s">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Keamanan Terjamin</h3>
+                    <p>Sistem keamanan berlapis untuk melindungi data dan transaksi kamu.</p>
+                </div>
+                <div class="feature-card" style="--delay: 0.3s">
+                    <div class="feature-icon">🎁</div>
+                    <h3>Bonus Besar</h3>
+                    <p>Bonus new member, cashback, dan event-event menarik setiap minggu.</p>
+                </div>
+                <div class="feature-card" style="--delay: 0.4s">
+                    <div class="feature-icon">📱</div>
+                    <h3>Mobile Friendly</h3>
+                    <p>Bisa dimainkan di HP, tablet, atau komputer tanpa download.</p>
+                </div>
+                <div class="feature-card" style="--delay: 0.5s">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Game Fair Play</h3>
+                    <p>Sistem RNG bersertifikat untuk jaminan keadilan permainan.</p>
+                </div>
+                <div class="feature-card" style="--delay: 0.6s">
+                    <div class="feature-icon">💬</div>
+                    <h3>Support 24/7</h3>
+                    <p>Customer service siap membantu kapan saja melalui live chat.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GAMES PREVIEW -->
+    <section class="games-preview-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Game <span class="text-gold">Populer</span></h2>
+                <p>Pilihan game terbaik untuk kamu</p>
+            </div>
+            <div class="games-grid">
+                <div class="game-card">
+                    <div class="game-image" style="background: linear-gradient(135deg, #ff6b6b, #ee5a24);">
+                        <i class="ti ti-dice"></i>
+                    </div>
+                    <div class="game-info">
+                        <h3>Slot Online</h3>
+                        <p>500+ mesin slot dari provider terbaik</p>
+                        <div class="game-stats">
+                            <span><i class="ti ti-star"></i> 4.9</span>
+                            <span><i class="ti ti-users"></i> 5.2K</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="game-card">
+                    <div class="game-image" style="background: linear-gradient(135deg, #6c5ce7, #a29bfe);">
+                        <i class="ti ti-cards"></i>
+                    </div>
+                    <div class="game-info">
+                        <h3>Casino Live</h3>
+                        <p>Baccarat, Roulette, Blackjack dengan dealer cantik</p>
+                        <div class="game-stats">
+                            <span><i class="ti ti-star"></i> 4.8</span>
+                            <span><i class="ti ti-users"></i> 3.1K</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="game-card">
+                    <div class="game-image" style="background: linear-gradient(135deg, #00b894, #00cec9);">
+                        <i class="ti ti-ball-football"></i>
+                    </div>
+                    <div class="game-info">
+                        <h3>Sports Betting</h3>
+                        <p>Pasang taruhan bola, basketball, dan lainnya</p>
+                        <div class="game-stats">
+                            <span><i class="ti ti-star"></i> 4.7</span>
+                            <span><i class="ti ti-users"></i> 2.8K</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top: 40px;">
+                <a href="games.html" class="btn btn-secondary">
+                    <i class="ti ti-grid-dots"></i> Lihat Semua Game
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- INFO TABLE -->
+    <section class="info-section" id="info">
+        <div class="container">
+            <div class="info-table-wrapper">
+                <table class="info-table">
+                    <thead>
+                        <tr>
+                            <th colspan="2">
+                                <i class="ti ti-info-circle"></i>
+                                Informasi Situs
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Jenis Permainan</td>
+                            <td>🎰 Slot, Casino, Sports, Live Games</td>
+                        </tr>
+                        <tr>
+                            <td>Minimal Deposit</td>
+                            <td>💸 Rp. 5.000</td>
+                        </tr>
+                        <tr>
+                            <td>Metode Transaksi</td>
+                            <td>🟢 Transfer Bank, 🟢 E-Wallet, 🟢 Pulsa</td>
+                        </tr>
+                        <tr>
+                            <td>Rating</td>
+                            <td>⭐⭐⭐⭐⭐ (4.9/5.0)</td>
+                        </tr>
+                        <tr>
+                            <td>Jam Operational</td>
+                            <td>⏰ 24 Jam Non-Stop</td>
+                        </tr>
+                        <tr>
+                            <td>Minimal Withdraw</td>
+                            <td>💸 Rp. 50.000</td>
+                        </tr>
+                        <tr>
+                            <td>Proses Withdraw</td>
+                            <td>⚡ Maksimal 3 Menit</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-card">
+                <h2>Siap Untuk <span class="text-gold">Menang Besar</span>?</h2>
+                <p>Daftar sekarang dan dapatkan bonus new member 100%!</p>
+                <a href="register.html" class="btn btn-primary btn-lg">
+                    <i class="ti ti-rocket"></i>
+                    Daftar Sekarang
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo"><i class="ti ti-crown"></i> GACOR66</div>
+                    <p>Platform gaming terpercaya #1 Indonesia dengan jackpot terbesar.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="games.html">Games</a>
+                    <a href="promotions.html">Promosi</a>
+                    <a href="help.html">Bantuan</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <a href="#">Live Chat</a>
+                    <a href="#">WhatsApp</a>
+                    <a href="#">Telegram</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Responsible Gaming</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 GACOR66 — Platform Gaming Terpercaya</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="ti ti-brand-facebook"></i></a>
+                    <a href="#"><i class="ti ti-brand-instagram"></i></a>
+                    <a href="#"><i class="ti ti-brand-twitter"></i></a>
+                    <a href="#"><i class="ti ti-brand-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LIVE CHAT BUTTON -->
+    <a href="#" class="live-chat-btn" id="liveChat">
+        <i class="ti ti-message"></i>
+    </a>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" onclick="scrollToTop()">
+        <i class="ti ti-chevron-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
